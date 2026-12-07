@@ -1,5 +1,29 @@
 # Changelog
 
+## [2.0.2](https://github.com/quokkify/java-test-automation-template/compare/v2.0.1...v2.0.2) (2026-12-07)
+
+<!-- project-toolkit:release-notes v2 -->
+**At a glance:** 1 updated · 6 internal
+
+### ⬆️ Updated
+
+- q4j 0.15.0 → 0.16.0 ([#71](https://github.com/quokkify/java-test-automation-template/pull/71))
+
+<details><summary>Internal changes (6 PRs)</summary>
+
+**Dependencies**
+
+- actions/setup-java v6.2.0 → v6.3.0 ([#70](https://github.com/quokkify/java-test-automation-template/pull/70))
+- archgate 0.2.1 → 0.4.0 ([#76](https://github.com/quokkify/java-test-automation-template/pull/76))
+- gradle 9.9.0 → 9.9.3 ([#68](https://github.com/quokkify/java-test-automation-template/pull/68), [#75](https://github.com/quokkify/java-test-automation-template/pull/75))
+
+**Maintenance**
+
+- **renovate:** adopt the supply-chain hardening and stack grouping presets ([#73](https://github.com/quokkify/java-test-automation-template/pull/73))
+- **template:** update shared project template ([#74](https://github.com/quokkify/java-test-automation-template/pull/74))
+
+</details>
+
 ## [2.0.1](https://github.com/quokkify/java-test-automation-template/compare/v2.0.0...v2.0.1) (2026-11-11)
 
 <!-- project-toolkit:release-notes v2 -->
