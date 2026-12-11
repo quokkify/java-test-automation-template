@@ -1,5 +1,28 @@
 # Changelog
 
+## [2.0.3](https://github.com/quokkify/java-test-automation-template/compare/v2.0.2...v2.0.3) (2026-12-11)
+
+<!-- project-toolkit:release-notes v2 -->
+**At a glance:** 1 updated · 4 internal
+
+### ⬆️ Updated
+
+- q4j 0.16.0 → 0.17.0 ([#80](https://github.com/quokkify/java-test-automation-template/pull/80))
+
+<details><summary>Internal changes (4 PRs)</summary>
+
+**Dependencies**
+
+- checkstyle 14.4.0 → 14.5.0 ([#78](https://github.com/quokkify/java-test-automation-template/pull/78))
+- com.github.spotbugs 6.5.13 → 6.5.15 ([#77](https://github.com/quokkify/java-test-automation-template/pull/77))
+
+**Maintenance**
+
+- **template:** update shared project template ([#81](https://github.com/quokkify/java-test-automation-template/pull/81))
+- **workflows:** run the CI workflow on pushes to dev as well as main ([#82](https://github.com/quokkify/java-test-automation-template/pull/82))
+
+</details>
+
 ## [2.0.2](https://github.com/quokkify/java-test-automation-template/compare/v2.0.1...v2.0.2) (2026-12-07)
 
 <!-- project-toolkit:release-notes v2 -->
