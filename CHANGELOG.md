@@ -2,25 +2,30 @@
 
 ## [2.0.3](https://github.com/quokkify/java-test-automation-template/compare/v2.0.2...v2.0.3) (2026-12-14)
 
+<!-- project-toolkit:release-notes v2 -->
+**At a glance:** 1 fixed · 1 updated · 7 internal
 
-### 🐛 Bug Fixes
+### 🐛 Fixed
 
-* **deps:** update q4j to v0.17.0 ([#80](https://github.com/quokkify/java-test-automation-template/issues/80)) ([ab1c6e9](https://github.com/quokkify/java-test-automation-template/commit/ab1c6e9ab2eb20d09a09ab8a378787bb60e1f6fb))
+- gradle 9.9.3 → 9.9.4 ([#83](https://github.com/quokkify/java-test-automation-template/pull/83))
 
+### ⬆️ Updated
 
-### 📦 Dependencies
+- q4j 0.16.0 → 0.17.0 ([#80](https://github.com/quokkify/java-test-automation-template/pull/80))
 
-* **deps:** update checkstyle to v14.5.0 ([#78](https://github.com/quokkify/java-test-automation-template/issues/78)) ([0a04b92](https://github.com/quokkify/java-test-automation-template/commit/0a04b9233911d2715fec561cc67fa370d237c4bc))
-* **deps:** update com.github.spotbugs to v6.5.15 ([#77](https://github.com/quokkify/java-test-automation-template/issues/77)) ([097f9df](https://github.com/quokkify/java-test-automation-template/commit/097f9dfff80a08b5e0358efa5013431fe479ba53))
-* **deps:** update gradle to v9.9.4 [security] ([#83](https://github.com/quokkify/java-test-automation-template/issues/83)) ([ef44eb1](https://github.com/quokkify/java-test-automation-template/commit/ef44eb1a712fa4036b53917ab7d3441b7f993790))
+<details><summary>Internal changes (7 PRs)</summary>
 
+**Dependencies**
 
-### 🧹 Chores
+- checkstyle 14.4.0 → 14.5.0 ([#78](https://github.com/quokkify/java-test-automation-template/pull/78))
+- com.github.spotbugs 6.5.13 → 6.5.15 ([#77](https://github.com/quokkify/java-test-automation-template/pull/77))
 
-* **template:** update shared project template ([#81](https://github.com/quokkify/java-test-automation-template/issues/81)) ([3ef0da8](https://github.com/quokkify/java-test-automation-template/commit/3ef0da86f4da55fd5fbfffffa81ae9ec561b8ca1))
-* **template:** update shared project template ([#84](https://github.com/quokkify/java-test-automation-template/issues/84)) ([29ce128](https://github.com/quokkify/java-test-automation-template/commit/29ce128e836fadd1d940abd6d5c1374cca263ba9))
-* **template:** update shared project template ([#85](https://github.com/quokkify/java-test-automation-template/issues/85)) ([7ee8e10](https://github.com/quokkify/java-test-automation-template/commit/7ee8e107330b2e4bccb1af200edfa12d45a32c13))
-* **template:** update shared project template ([#86](https://github.com/quokkify/java-test-automation-template/issues/86)) ([260024a](https://github.com/quokkify/java-test-automation-template/commit/260024ac479de5555a5c39417101bd811ab910c0))
+**Maintenance**
+
+- **template:** update shared project template ([#81](https://github.com/quokkify/java-test-automation-template/pull/81), [#84](https://github.com/quokkify/java-test-automation-template/pull/84)–[#86](https://github.com/quokkify/java-test-automation-template/pull/86))
+- **workflows:** run the CI workflow on pushes to dev as well as main ([#82](https://github.com/quokkify/java-test-automation-template/pull/82))
+
+</details>
 
 ## [2.0.2](https://github.com/quokkify/java-test-automation-template/compare/v2.0.1...v2.0.2) (2026-12-07)
 
