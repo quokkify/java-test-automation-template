@@ -1,5 +1,33 @@
 # Changelog
 
+## [2.0.3](https://github.com/quokkify/java-test-automation-template/compare/v2.0.2...v2.0.3) (2026-12-15)
+
+<!-- project-toolkit:release-notes v2 source=c8862f50c1c353cc44a2c32c6b64ca369bf75afd -->
+**At a glance:** 1 fixed · 1 updated · 8 internal
+
+### 🐛 Fixed
+
+- gradle 9.9.3 → 9.9.4 ([#83](https://github.com/quokkify/java-test-automation-template/pull/83))
+
+### ⬆️ Updated
+
+- q4j 0.16.0 → 0.17.0 ([#80](https://github.com/quokkify/java-test-automation-template/pull/80))
+
+<details><summary>Internal changes (8 PRs)</summary>
+
+**Dependencies**
+
+- checkstyle 14.4.0 → 14.5.0 ([#78](https://github.com/quokkify/java-test-automation-template/pull/78))
+- com.github.spotbugs 6.5.13 → 6.5.15 ([#77](https://github.com/quokkify/java-test-automation-template/pull/77))
+
+**Maintenance**
+
+- **release:** switch to the dev → main release flow ([#87](https://github.com/quokkify/java-test-automation-template/pull/87))
+- **template:** update shared project template ([#81](https://github.com/quokkify/java-test-automation-template/pull/81), [#84](https://github.com/quokkify/java-test-automation-template/pull/84)–[#86](https://github.com/quokkify/java-test-automation-template/pull/86))
+- **workflows:** run the CI workflow on pushes to dev as well as main ([#82](https://github.com/quokkify/java-test-automation-template/pull/82))
+
+</details>
+
 ## [2.0.2](https://github.com/quokkify/java-test-automation-template/compare/v2.0.1...v2.0.2) (2026-12-07)
 
 <!-- project-toolkit:release-notes v2 -->
